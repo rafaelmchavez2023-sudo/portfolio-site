@@ -117,7 +117,7 @@ export default function Experience() {
             <div className="media media-pair">
               <figure>
                 <div className="video-placeholder" role="img" aria-label="Video placeholder: Opening moves against RoBobby"></div>
-                <figcaption>Opening moves against RoBobby (1x)</figcaption>
+                <figcaption>Opening moves against RoBobby (4x)</figcaption>
               </figure>
               <figure>
                 <video controls playsInline preload="metadata" poster="/assets/robobby-capturing-pieces-4x-poster.jpg">
