@@ -44,6 +44,7 @@ export default function Experience() {
         </section>
       </div>
 
+      <div id="research"></div>
       <div className="section-band sticky">
         <div className="wrap"><p className="label">Research Experience</p></div>
       </div>
@@ -101,6 +102,7 @@ export default function Experience() {
         </section>
       </div>
 
+      <div id="projects"></div>
       <div className="section-band sticky">
         <div className="wrap"><p className="label">Projects</p></div>
       </div>
@@ -166,6 +168,7 @@ export default function Experience() {
         </section>
       </div>
 
+      <div id="leadership"></div>
       <div className="section-band sticky">
         <div className="wrap"><p className="label">Leadership</p></div>
       </div>
