@@ -144,7 +144,7 @@ export default function Experience() {
                 <figcaption>Robot Arm User Control Panel with LED state feedback (2x speed)</figcaption>
               </figure>
             </div>
-            <div className="tags"><span>Computer Vision</span><span>STM32</span><span>3D Printing</span><span>Stockfish API</span></div>
+            <div className="tags"><span>Computer Vision</span><span>STM32</span><span>3D Printing</span><span>Stockfish API</span><span>Embedded Systems</span><span>Mechanical Design</span></div>
           </div>
 
           <div className="project">
