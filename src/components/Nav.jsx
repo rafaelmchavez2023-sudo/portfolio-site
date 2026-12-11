@@ -2,8 +2,8 @@ import { useEffect, useRef } from 'react';
 import { Link, NavLink, useLocation } from 'react-router-dom';
 
 const EXPERIENCE_LINKS = [
-  { label: 'Work Experience', to: '/experience', hash: '' },
-  { label: 'Research Experience', to: '/experience#research', hash: '#research' },
+  { label: 'Professional', to: '/experience', hash: '' },
+  { label: 'Research', to: '/experience#research', hash: '#research' },
   { label: 'Projects', to: '/experience#projects', hash: '#projects' },
   { label: 'Extracurriculars', to: '/experience#leadership', hash: '#leadership' },
 ];

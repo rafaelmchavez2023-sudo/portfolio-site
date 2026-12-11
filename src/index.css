@@ -74,7 +74,7 @@ header.site {
 nav.links {
   display: flex;
   flex-wrap: wrap;
-  gap: 8px 20px;
+  gap: 8px 15px;
   font-size: 14px;
   font-family: "IBM Plex Serif", Georgia, serif;
   text-transform: uppercase;
