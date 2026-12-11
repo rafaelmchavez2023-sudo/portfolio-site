@@ -114,6 +114,18 @@ export default function Experience() {
             </div>
             <div className="org-line">Autonomous Chess-Playing Robot Mechatronics Project (Personal Project)</div>
             <p>Designing and building a chess-playing robot arm entirely from scratch, including custom 3D-printed linkages, hand-selected motors, sensors, and an STM32 microcontroller, and a computer vision pipeline that reads the board and piece positions in real time. Move selection runs through a Stockfish API, translated into physical arm motion through a control stack built from the ground up.</p>
+            <div className="media media-pair">
+              <figure>
+                <div className="video-placeholder" role="img" aria-label="Video placeholder: Opening moves against RoBobby"></div>
+                <figcaption>Opening moves against RoBobby (1x)</figcaption>
+              </figure>
+              <figure>
+                <video controls playsInline preload="metadata" poster="/assets/robobby-capturing-pieces-4x-poster.jpg">
+                  <source src="/assets/robobby-capturing-pieces-4x.mp4" type="video/mp4" />
+                </video>
+                <figcaption>RoBobby Capturing Pieces (4x)</figcaption>
+              </figure>
+            </div>
             <div className="media">
               <figure>
                 <img src="/assets/robobby-fischer-sketch.jpg" alt="Hand-drawn concept sketch of the SCARA chess robot with an electromagnet end effector" loading="lazy" />
