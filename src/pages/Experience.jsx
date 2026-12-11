@@ -116,6 +116,10 @@ export default function Experience() {
             <p>Designing and building a chess-playing robot arm entirely from scratch, including custom 3D-printed linkages, hand-selected motors, sensors, and an STM32 microcontroller, and a computer vision pipeline that reads the board and piece positions in real time. Move selection runs through a Stockfish API, translated into physical arm motion through a control stack built from the ground up.</p>
             <div className="media media-pair">
               <figure>
+                <img src="/assets/robobby-fischer-setup.jpg" alt="RoBobby Fischer SCARA chess robot arm beside the chessboard on a lab workbench" loading="lazy" />
+                <figcaption>RoBobby Fischer at the board</figcaption>
+              </figure>
+              <figure>
                 <video controls playsInline preload="metadata" poster="/assets/robobby-capturing-pieces-4x-poster.jpg">
                   <source src="/assets/robobby-capturing-pieces-4x.mp4" type="video/mp4" />
                 </video>
