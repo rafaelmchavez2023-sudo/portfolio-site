@@ -250,7 +250,6 @@ p:last-child { margin-bottom: 0; }
 .media img { object-fit: contain; background: #fff; }
 .media.media-pair { grid-template-columns: repeat(2, 1fr); max-width: 700px; margin-left: auto; margin-right: auto; }
 .media-pair video { object-fit: contain; }
-.video-placeholder { width: 100%; aspect-ratio: 3 / 4; background: #000; border: 1px solid var(--rule); border-radius: 3px; }
 .media figcaption { margin-top: 6px; font-family: "IBM Plex Sans", sans-serif; font-size: 12.5px; color: var(--muted); }
 @media (max-width: 700px) { .media { grid-template-columns: 1fr; } }
 .project.side-right, .project.side-left { display: grid; gap: 24px; align-items: start; }
